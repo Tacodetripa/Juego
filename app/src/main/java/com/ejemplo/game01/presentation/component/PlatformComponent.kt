@@ -25,12 +25,12 @@ fun PlatformComponent(
     val screenY = platform.position.y
 
     val platformColor = when (platform.type) {
-        PlatformType.NORMAL -> Color(0xFF8B4513) // Marrón
-        PlatformType.BREAKABLE -> Color(0xFFDAA520)
-        PlatformType.BOUNCY -> Color(0xFF00CED1)
-        PlatformType.MOVING -> Color(0xFF9370DB)
-        PlatformType.ICE -> Color(0xFFB0E0E6)
-        PlatformType.SPIKE -> Color(0xFFDC143C)
+        PlatformType.NORMAL -> Color(0xFF7B2CBF) // Morado intenso
+        PlatformType.BREAKABLE -> Color(0xFFFF6B35) // Naranja vibrante
+        PlatformType.BOUNCY -> Color(0xFF10F73D) // Verde neón
+        PlatformType.MOVING -> Color(0xFFFFC300) // Amarillo dorado
+        PlatformType.ICE -> Color(0xFF5390D9) // Azul eléctrico
+        PlatformType.SPIKE -> Color(0xFFFF006E) // Rosa neón
     }
 
     Box(

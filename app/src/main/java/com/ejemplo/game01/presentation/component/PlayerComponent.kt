@@ -21,7 +21,7 @@ fun PlayerComponent(
     val screenX = player.position.x - cameraOffset
     val screenY = player.position.y
 
-    val playerColor = Color(0xFFE74C3C) // Rojo
+    val playerColor = Color(0xFF00D9FF) // Cian brillante
 
     val alpha = if (player.isInvulnerable) {
         if ((player.invulnerabilityTimer / 100) % 2 == 0L) 0.3f else 1f
